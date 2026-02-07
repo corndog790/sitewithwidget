@@ -1,0 +1,114 @@
+body {
+    font-family: Arial,  sans-serif; /* Семейство шрифтов */
+    font-size: 15px; /* Размер основного шрифта в <p></p>  */
+    background-color: #f0f0f0; /* Цвет фона веб-страницы */
+    color: #333333; /* Цвет основного текста */ 
+}
+h1 {
+    color: skyblue; /* Цвет заголовка */
+    font-size: 24px; /* Размер шрифта в пунктах */
+    font-family: Georgia, serif; /* Семейство шрифтов */
+    animation: text-color 3s infinite;
+    animation: text-move 5s infinite;
+}
+
+h2 {
+    color: paleturquoise;
+    font-family: Georgia, serif;
+    animation: text-color2 3s infinite;
+}
+
+h3 {
+    color: darkmagenta;
+    font-family: Georgia, serif;
+    animation: text-color3 3s infinite;
+}
+
+li {
+    color:chartreuse;
+    font-family: Georgia, serif;
+    animation: text-color4 3s infinite;
+}
+
+
+@keyframes text-color {
+    0% {
+        color: skyblue
+    }
+    33% {
+        color: rgb(1, 61, 14)
+    }
+    66% {
+        color: darkred
+    }
+    99% {
+        color: skyblue
+    }
+}
+
+@keyframes text-move {
+    0% {
+        margin-left: 0px
+    }
+    50% {
+        margin-left: 50px
+    }
+    100% {
+        margin-left: 0px
+    }
+}
+
+img {
+    animation: img-size 2s infinite;
+}
+
+@keyframes img-size {
+    0% {
+        width: 400px;
+        height: 200px
+    }
+    50% {
+        width: 150px;
+        height: 500px;
+    }
+    100% {
+        width: 400px;
+        height: 200px
+    }
+}
+
+@keyframes text-color2 {
+    0% {
+        color: paleturquoise;
+    }
+    50% {
+        color:goldenrod
+    }
+    100% {
+        color: paleturquoise;
+    }
+}
+
+@keyframes text-color3 {
+    0% {
+        color: darkmagenta;
+    }
+    50% {
+        color: coral;
+    }
+    100% {
+        color: darkmagenta;
+    }
+}
+
+@keyframes text-color4 {
+    0% {
+        color:chartreuse;
+    }
+    50% {
+        color:hotpink
+    }
+    100% {
+        color:chartreuse;
+    }
+}
